@@ -36,7 +36,7 @@ MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
 Other flags:
 
 ```sh
-python3 main.py --self-test    # run the validate() checks (incl. negative cases)
+python3 main.py --self-test    # run the check() gate (incl. negative cases)
 python3 main.py --verify-only  # write the entry and print its sha256
 ```
 
